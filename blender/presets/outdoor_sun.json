@@ -1,0 +1,10 @@
+{
+  "about": "Outdoors, clear mid-afternoon: a hard sun high from camera left, blue sky fill. The HDRI lights; the camera sees a clean gradient sky.",
+  "world": {"color": "#CFE0F2", "strength": 1.0, "hdri": "kloofendal_43d_clear_puresky", "hdri_strength": 0.7,
+            "tint": 0.3, "show_background": false, "sky": ["#6F9BD8", "#D6E4F3"]},
+  "stage_color": "#E2D6C2",
+  "lights": [
+    {"name": "sun", "kind": "SUN", "pos": [-5, -4, 6], "rot": [45, 0, -50], "energy": 4.8, "color": "#FFF2DE", "size": 0.6},
+    {"name": "sky fill", "kind": "AREA", "pos": [5, -4, 4], "target": [0, 0.5, 1.2], "energy": 160, "color": "#B4CBEE", "size": 6.0, "shadow": false}
+  ]
+}

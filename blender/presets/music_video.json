@@ -1,0 +1,13 @@
+{
+  "about": "Warm practicals in haze, deep shadows, a soft cool edge. For music videos and moody interiors (the one-take dollhouse look).",
+  "world": {"color": "#1A1714", "strength": 0.18, "hdri": true, "hdri_strength": 0.12},
+  "stage_color": "#C9BFB0",
+  "lights": [
+    {"name": "pendant", "kind": "POINT", "pos": [0, 0.3, 2.3], "energy": 260, "color": "#FFB86E", "size": 0.06, "bulb": 18, "bulb_r": 0.045},
+    {"name": "practical left", "kind": "POINT", "pos": [-2.2, 1.6, 1.4], "energy": 90, "color": "#FFA85A", "size": 0.05, "bulb": 12, "bulb_r": 0.04},
+    {"name": "practical right", "kind": "POINT", "pos": [2.2, 1.6, 1.4], "energy": 90, "color": "#FFA85A", "size": 0.05, "bulb": 12, "bulb_r": 0.04},
+    {"name": "soft key", "kind": "AREA", "pos": [-1.8, -2.6, 2.6], "target": [0, 0.2, 0.9], "energy": 130, "color": "#FFD9B0", "size": 2.0},
+    {"name": "cool edge", "kind": "AREA", "pos": [2.4, 2.6, 2.2], "target": [0, 0.2, 1.1], "energy": 110, "color": "#8FA6D8", "size": 1.0}
+  ],
+  "haze": {"density": 0.018, "color": "#FFF3E6", "size": [10, 10, 4.5], "anisotropy": 0.5}
+}

@@ -1,0 +1,10 @@
+{
+  "about": "Outdoors, the last hour before sunset: a low, hard, warm sun from camera left (long shadows), cool sky fill from the right. The HDRI lights; the camera sees a clean gradient sky.",
+  "world": {"color": "#C9D6E8", "strength": 0.9, "hdri": "qwantani_late_afternoon_puresky", "hdri_strength": 0.55,
+            "tint": 0.25, "show_background": false, "sky": ["#7FA3D8", "#EBC9A4"]},
+  "stage_color": "#D9C3A5",
+  "lights": [
+    {"name": "sun", "kind": "SUN", "pos": [-6, -4, 3], "rot": [77, 0, -62], "energy": 4.6, "color": "#FFB26A", "size": 0.8},
+    {"name": "sky fill", "kind": "AREA", "pos": [5, -4, 4], "target": [0, 0.5, 1.2], "energy": 220, "color": "#9DB7E6", "size": 6.0, "shadow": false}
+  ]
+}

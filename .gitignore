@@ -1,0 +1,20 @@
+# test renders and scratch
+_test/
+renders/
+out/
+*.blend1
+__pycache__/
+*.pyc
+# downloaded assets never live in the repo (setup puts them in ~/genga-previs-data)
+cache/
+downloads/
+polyhaven/
+/quaternius/
+*.glb
+*.hdr
+*.part
+# ...except the bundled Quaternius rig (CC0), which ships with the skill
+!assets/quaternius/
+!assets/quaternius/*.glb
+.DS_Store
+._*

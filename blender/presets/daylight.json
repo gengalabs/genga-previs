@@ -1,0 +1,9 @@
+{
+  "about": "Clear late-morning sun from camera left, sky fill, soft bounce. Exteriors and bright interiors.",
+  "world": {"color": "#BFD2EA", "strength": 0.9, "hdri": true, "hdri_strength": 0.7},
+  "stage_color": "#E9E4D9",
+  "lights": [
+    {"name": "sun", "kind": "SUN", "pos": [-3, -3, 5], "rot": [42, 0, -38], "energy": 4.2, "color": "#FFF2DC", "size": 1.2},
+    {"name": "bounce", "kind": "AREA", "pos": [1.5, -2.5, 0.6], "target": [0, 0.3, 1.0], "energy": 80, "color": "#FBF0DE", "size": 3.0, "shadow": false}
+  ]
+}

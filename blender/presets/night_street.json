@@ -1,0 +1,12 @@
+{
+  "about": "Night exterior: one hard overhead street-lamp cone in haze, a blue moon fill, a warm window glow behind. Rain and wet ground read well under it.",
+  "world": {"color": "#05070B", "strength": 0.08},
+  "stage_color": "#5E5F63",
+  "lights": [
+    {"name": "lamp cone", "kind": "SPOT", "pos": [0, 0.2, 3.6], "target": [0, 0.2, 0], "energy": 1500, "color": "#F4F1E6", "size": 0.08, "spot": 40, "blend": 0.12},
+    {"name": "moon fill", "kind": "AREA", "pos": [-2.5, -3.4, 3.0], "target": [0, 0.2, 1.0], "energy": 70, "color": "#4A5F8C", "size": 4.0},
+    {"name": "window glow", "kind": "AREA", "pos": [1.8, 3.0, 1.6], "target": [0, 0, 1.0], "energy": 60, "color": "#FFB46A", "size": 1.2},
+    {"name": "edge", "kind": "AREA", "pos": [-2.0, 2.6, 2.4], "target": [0, 0.2, 1.2], "energy": 90, "color": "#9DB4E6", "size": 0.8}
+  ],
+  "haze": {"density": 0.035, "color": "#DDE4F0", "size": [8, 8, 4.5], "anisotropy": 0.6}
+}
